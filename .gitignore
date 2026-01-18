@@ -1,0 +1,53 @@
+# =========================
+# Python / Virtual env
+# =========================
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# =========================
+# Data / outputs (ne pas versionner)
+# =========================
+
+data/
+*.zip
+notebooks/runs/
+
+outputs/
+runs/
+checkpoints/
+*.pth
+*.pt
+
+# =========================
+# Secrets / credentials
+# =========================
+kaggle.json
+**/kaggle.json
+.kaggle/
+**/.kaggle/
+.env
+.env.*
+*.key
+
+# =========================
+# OS / editors
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+add
