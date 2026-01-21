@@ -39,7 +39,7 @@ jupyter notebook
 
 Le dataset provient de **Kaggle : Pulmonary Nodule**
 
-⚠️ Il n'est **PAS inclus** dans le dépôt GitHub
+ Il n'est **PAS inclus** dans le dépôt GitHub
 
 **Lien Kaggle :**
 https://www.kaggle.com/competitions/pulmonary-nodule/data
@@ -75,7 +75,7 @@ Pulmonary_detection/
 
 ## Notebooks fournis
 
-Le notebook est conçu comme suit  **dans l'ordre** :
+Le notebook est conçu comme suit **dans l'ordre** :
 
 ### 1. **Dataset setup**
    - Extraction du ZIP
@@ -111,7 +111,7 @@ Le notebook est conçu comme suit  **dans l'ordre** :
 
 ## Entraînement YOLOv8
 
-**Modèle ** : `yolov8n.pt`
+**Modèle** : `yolov8n.pt`
 
 L'entraînement est lancé depuis un notebook.
 
@@ -135,8 +135,6 @@ Les résultats sont générés dans : `runs/detect/train*/weights/`
 - **Recall** = TP / (TP + FN)
 - **F1-score** = 2 × Precision × Recall / (Precision + Recall)
 - **IoU** = intersection / union des bounding boxes
-
-
 
 ## .gitignore recommandé
 
