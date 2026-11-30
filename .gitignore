@@ -21,16 +21,22 @@ build/
 # =========================
 # Data / outputs (ne pas versionner)
 # =========================
-
 data/
-*.zip
 notebooks/runs/
-
 outputs/
 runs/
 checkpoints/
 *.pth
 *.pt
+*.onnx
+*.weights
+*.zip
+*.mha
+*.png
+*.jpg
+*.jpeg
+BBox_List_2017.csv
+Data_Entry_2017.csv
 
 # =========================
 # Secrets / credentials
@@ -50,4 +56,3 @@ kaggle.json
 Thumbs.db
 .vscode/
 .idea/
-add
